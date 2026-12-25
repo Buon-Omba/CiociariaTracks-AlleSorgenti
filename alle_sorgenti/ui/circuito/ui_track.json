@@ -1,0 +1,21 @@
+{
+  "name": "Alle sorgenti (circuito)",
+  "description": "Circuito andata e ritorno con inversione su due rotonde. Strada reale generata da GeoJSON + OpenStreetMap + DEM (46.84 km al giro, dislivello 175 m, rilievo x2). Strada a doppio senso percorsa nei due versi; traguardo sulla rotonda di partenza. Dati © OpenStreetMap contributors (ODbL). Edifici: Overture Maps Foundation, Microsoft ML Buildings (ODbL). Edifici di Castrocielo, Esperia, Pontecorvo, Roccasecca: Regione Lazio, Database Geotopografico v. 2020 (CC BY 4.0). Immagini satellitari: Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016), CC BY 4.0. Licenza: The Unlicense (dati di terzi: vedi CREDITS.md).",
+  "tags": [
+    "circuit",
+    "Italy",
+    "real road"
+  ],
+  "geotags": [
+    "41.45143",
+    "13.64914"
+  ],
+  "country": "Italy",
+  "city": "",
+  "length": "46841",
+  "width": "7.5 m",
+  "pitboxes": "4",
+  "run": "counter-clockwise",
+  "author": "Buon-Omba",
+  "version": "3.0"
+}

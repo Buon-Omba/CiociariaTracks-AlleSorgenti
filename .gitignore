@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+dati/overture/*.state
+dati/modelli/
+# file generati da build_track_osm.py (troppo grandi per GitHub): la pista pronta è nelle Release
+alle_sorgenti/*.kn5
+alle_sorgenti/**/*.ai
+backup_itinerario_x1/
+# zip DBGT della Regione Lazio scaricati a mano (si estraggono in dati/lazio/dbgt2020/)
+comuni/
+_2020_DBGT_5K_SHP.tar.gz
+# uscita locale della build
+OUT/

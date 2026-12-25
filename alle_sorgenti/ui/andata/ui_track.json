@@ -1,0 +1,22 @@
+{
+  "name": "Alle sorgenti (andata)",
+  "description": "Andata. Strada reale generata da GeoJSON + OpenStreetMap + DEM (23.22 km, dislivello 175 m, rilievo x2). Strada chiusa da guardrail alle due estremità. Dati © OpenStreetMap contributors (ODbL). Edifici: Overture Maps Foundation, Microsoft ML Buildings (ODbL). Edifici di Castrocielo, Esperia, Pontecorvo, Roccasecca: Regione Lazio, Database Geotopografico v. 2020 (CC BY 4.0). Immagini satellitari: Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016), CC BY 4.0. Licenza: The Unlicense (dati di terzi: vedi CREDITS.md).",
+  "tags": [
+    "A2B",
+    "Italy",
+    "real road",
+    "point to point"
+  ],
+  "geotags": [
+    "41.45143",
+    "13.64914"
+  ],
+  "country": "Italy",
+  "city": "",
+  "length": "23221",
+  "width": "7.5 m",
+  "pitboxes": "4",
+  "run": "A2B",
+  "author": "Buon-Omba",
+  "version": "3.0"
+}
